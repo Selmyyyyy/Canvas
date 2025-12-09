@@ -1,0 +1,21 @@
+*{
+    border: 1px solid crimson;
+    box-sizing: border-box;
+}
+
+html, body{
+    margin: 0px;
+    padding: 0px;
+    height: 100vh;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+}
+
+#my-canvas{
+    background-color: white;
+}
